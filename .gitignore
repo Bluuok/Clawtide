@@ -6,3 +6,6 @@ data/
 .env
 .DS_Store
 scripts/.im-env
+.agent/
+.claude/
+

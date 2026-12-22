@@ -1,0 +1,15 @@
+# Project-local Codex defaults for Clawtide.
+# The user-level config supplies the desktop default; this file keeps the project consistent.
+# Only Codex-native models belong in this file. Gemini and Claude are external
+# Antigravity routes described and verified through AGENTS.md.
+model = "gpt-6-astra"
+model_reasoning_effort = "medium"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_model = "gpt-5.6-luna"
+default_subagent_reasoning_effort = "low"
+interrupt_message = true
